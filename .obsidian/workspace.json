@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "23cf0d1a9bb63594",
+    "type": "split",
+    "children": [
+      {
+        "id": "d00030a514254cd9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39490864f5b68d0b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "62e92252e7c231df",
+    "type": "split",
+    "children": [
+      {
+        "id": "134f634ebe625e0c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9738aa249805d44b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "92aa67a0edcf228b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "55ea61a4895860be",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d571187c2f8d5542",
+    "type": "split",
+    "children": [
+      {
+        "id": "62fa0cd60fe2022c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb3668b2b9a1c75c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "动态规划/区间DP（+环形与后效应处理）.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "区间DP（+环形与后效应处理） 的反向链接列表"
+            }
+          },
+          {
+            "id": "20e72e8052088adf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "贪心算法.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "贪心算法 的出链列表"
+            }
+          },
+          {
+            "id": "0e2bb2036ba81971",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "05db0187f2102782",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "2048d276300a80b1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "贪心算法.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "贪心算法 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "39490864f5b68d0b",
+  "lastOpenFiles": [
+    "动态规划/区间DP（+环形与后效应处理）.md",
+    "未命名.base",
+    "动态规划/背包DP.md",
+    "动态规划/状态压缩DP.md",
+    "动态规划/数位统计DP.md",
+    "动态规划/DP优化.md",
+    "动态规划/进阶问题.md",
+    "动态规划/树上DP.md",
+    "动态规划/前言.md",
+    "图论/进阶问题.md",
+    "图论/图的连通性问题.md",
+    "图论/最短路.md",
+    "图论/二分图匹配.md",
+    "图论/网络流.md",
+    "图论/最小生成树.md",
+    "并查集.md",
+    "无后效应.md",
+    "图论/代码模板/Tarjan算法.md",
+    "图论/代码模板/SSP模板.md",
+    "图论/基环树.md",
+    "图论/代码模板/欧拉路.md",
+    "图论/代码模板/Kruskal算法.md",
+    "图论/代码模板/Dijkstra.md",
+    "图论/代码模板/Floyd.md",
+    "图论/代码模板/Prim算法.md",
+    "图论/代码模板/ISAP模板.md",
+    "动态规划",
+    "代码模板/未命名",
+    "图论",
+    "图论/代码模板",
+    "未命名.canvas"
+  ]
+}
