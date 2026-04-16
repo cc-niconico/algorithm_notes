@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "点分治"
             }
+          },
+          {
+            "id": "9c894fd3747c1fc2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1111.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1111"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -184,8 +199,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9738aa249805d44b",
+  "active": "9c894fd3747c1fc2",
   "lastOpenFiles": [
+    "点分治.md",
+    "1111.md",
     "新建 文本文档.txt",
     "未命名",
     "新建文件夹",
@@ -214,7 +231,6 @@
     "图论/代码模板/Dijkstra.md",
     "图论/代码模板/Floyd.md",
     "图论/代码模板/Prim算法.md",
-    "图论/代码模板/ISAP模板.md",
     "动态规划",
     "代码模板/未命名",
     "图论",
