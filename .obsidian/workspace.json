@@ -11,10 +11,14 @@
             "id": "65acd68891d12a14",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "数据结构/平衡二叉树.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "平衡二叉树"
             }
           }
         ]
@@ -178,5 +182,9 @@
     }
   },
   "active": "65acd68891d12a14",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "数据结构/平衡二叉树.md",
+    "数据结构/代码模板",
+    "数据结构"
+  ]
 }
