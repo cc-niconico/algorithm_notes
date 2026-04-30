@@ -39,6 +39,7 @@ int get_rank(int x){
     return res;  
 }  
 int get_key(int p,int k){  
+	//如果需要可以改成返回指向节点的指针，以得到节点的全部信息
     if(k==t[t[p].lc].sz+1)return t[p].key;  
     else if(t[t[p].lc].sz>=k)return get_key(t[p].lc,k);  
     else return get_key(t[p].rc,k-1-t[t[p].lc].sz);  
