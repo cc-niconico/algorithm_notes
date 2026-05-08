@@ -20,4 +20,14 @@ void solve(int l,int r){
     }  
     for(int i=l;i<=mid;i++)add(rec[temp[i]].c,-rec[temp[i]].cnt);  
 }
+void solve(){  
+    for(int i=1;i<=n;i++)p[i]=i,rec[i].cnt=1;  
+    sort(p+1,p+1+n,cmp);  
+    for(int i=1;i<=n;i++){  //去重，如果需要
+        if(rec[p[i]].a==rec[p[i-1]].a&&rec[p[i]].b==rec[p[i-1]].b&&
+        rec[p[i]].c==rec[p[i-1]].c)rec[p[tot]].cnt++;  
+        else p[++tot]=p[i];  
+    }  
+    solve(1,tot);  
+}
 ```
