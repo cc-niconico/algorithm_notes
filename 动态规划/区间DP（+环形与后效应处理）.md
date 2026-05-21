@@ -8,4 +8,5 @@
 3.后效应处理：
 	1）断环强制选中，二次线性DP（后效应处理）
 	2）断环复制二倍转成线性DP
-	3）同层转移相互依赖，用线性代数求解方程组
+	3）同层转移相互依赖，用线性代数求解方程组；尤其是涉及概率期望的问题；
+	例题：[小玲的烦恼](https://www.luogu.com.cn/problem/P5516) [Broken robot](https://www.luogu.com.cn/problem/CF24D) 
