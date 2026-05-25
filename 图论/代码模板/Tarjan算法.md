@@ -65,7 +65,7 @@ void tarjan(int x,int pre){
             }  
             else low[x]=min(low[x],dfn[y]);  
         }  
-    if(root?cnt_cut>=2:cnt_cut>=1)cut[x]=1;  
+    if(root==x?cnt_cut>=2:cnt_cut>=1)cut[x]=1;  
 }  
 int n;  
 void solve(){  
