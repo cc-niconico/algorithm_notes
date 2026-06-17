@@ -3,7 +3,7 @@
 	2）线性左端点不变不足以满足dp的转移
 2.题型：
 	1）一维区间DP [涂色](https://www.luogu.com.cn/problem/P4170) 
-	2）二维区间DP
+	2）二维区间DP [翻转逆序对](https://www.luogu.com.cn/problem/P16920) 
 	3）环形区间DP：断环复制二倍
 3.后效应处理：
 	1）断环强制选中，二次线性DP（后效应处理）
