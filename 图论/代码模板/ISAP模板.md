@@ -5,7 +5,7 @@ const int maxm=1e6+5;
 const int INF=1e9;  
   
 int head[maxn],tot=1;  
-struct ele_e{int v,to,w;}e[maxm];  
+struct ele_e{int v,to,w;}e[maxm<<1];  
 void add(int u,int v,int w){e[++tot]={v,head[u],w};head[u]=tot;}  
   
 int N,s,t;  
