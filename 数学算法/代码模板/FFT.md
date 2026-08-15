@@ -8,6 +8,7 @@ void fft(complex<double> x[maxn]) {
 	    if (i > rev[i]) {
 		    swap(x[i], x[rev[i]]);
 		}  
+    }
     for (int len = 1; len < bound; len <<= 1) {  
         complex<double> dw{cos(pi/len), sin(pi/len)};  
         for (int l = 0; l < bound; l += len << 1) {  
@@ -22,6 +23,7 @@ void fft(complex<double> x[maxn]) {
 void solve() {
 	int n;
 	while (n >> bound) bound++;
-	for (int i = 1; i <= bound; i++)
+	for (int i = 1; i < 1 << bound; i++)
+		rev[i] = rev[i >> 1] >> 1 | (i & 1) << (bound - 1);
 }
 ```
