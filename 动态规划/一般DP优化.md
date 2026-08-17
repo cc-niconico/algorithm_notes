@@ -14,3 +14,5 @@
 2.树状数组/线段树优化：
 	1）条件：维护的查询范围集合与区间操作有关，或难以处理的代价累加需要实时更新；
 	2）例题：[方伯伯的玉米田](https://www.luogu.com.cn/problem/P3287) [基站选址](https://www.luogu.com.cn/problem/P2605) 
+3.单调队列优化：
+	1）条件：转移方程形式为$f_i=min_{L_i\leq j \ R_i}\{f_j+a[i]+b[j]\}$
