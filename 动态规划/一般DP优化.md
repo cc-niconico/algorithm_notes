@@ -16,4 +16,14 @@
 	2）例题：[方伯伯的玉米田](https://www.luogu.com.cn/problem/P3287) [基站选址](https://www.luogu.com.cn/problem/P2605) 
 3.单调队列优化：
 	1）条件：转移方程形式为$f_i=min_{L_i\leq j \leq R_i}\{f_j+a[i]+b[j]\}$ 
-	2）例题：
+	2）例题：[Pogo-Cow S](https://www.luogu.com.cn/problem/P3089) 
+	3）拓展：
+		$L_i$=1，$R_i$单增：单变量维护
+		$L_i$单增，$R_i$单增：单调队列维护
+		$L_i$不单调，$R_i$单增：单调栈+二分
+		$L_i$，$R_i$不单调：线段树
+4.其他优化：
+	1）平衡树：维护凸包
+	2）堆：反悔贪心
+	3）CDQ分治；
+	4）wqs二分；
