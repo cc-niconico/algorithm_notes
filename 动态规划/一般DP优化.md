@@ -15,13 +15,16 @@
 	1）条件：维护的查询范围集合与区间操作有关，或难以处理的代价累加需要实时更新；
 	2）例题：[方伯伯的玉米田](https://www.luogu.com.cn/problem/P3287) [基站选址](https://www.luogu.com.cn/problem/P2605) 
 3.单调队列优化：
-	1）条件：转移方程形式为$f_i=min_{L_i\leq j \leq R_i}\{f_j+a[i]+b[j]\}$ 
-	2）例题：[Pogo-Cow S](https://www.luogu.com.cn/problem/P3089) 
+	1）条件：转移方程形式为$f_i=min_{L_i\leq j \leq R_i}\{f_j+a[i]+b[j]\}$ （不局限于这个形式）
+	2）例题：[Pogo-Cow S](https://www.luogu.com.cn/problem/P3089) [划分](https://www.luogu.com.cn/problem/P5665) 
 	3）拓展：
 		$L_i,R_i$一端固定另一端单调/两端反向单调，一个变量即可维护；
 		$L_i,R_i$两端同向单调，单调队列维护；
 		$L_i,R_i$一端单调，另一端不单调，单调栈+二分 or 树状数组；
 		$L_i,R_i$两端都不单调，线段树；
+	4）总结：
+		单调队列优化的基础条件是，决策集合随着阶段增长而线性变化，并由此产生的单调性；
+		能O(n)优化的核心是，最佳决策点也随着阶段的线性增长而同向线性变化；
 4.其他优化：
 	1）平衡树：维护凸包
 	2）堆：反悔贪心
