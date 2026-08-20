@@ -13,7 +13,7 @@ int N,s,t;
 int nw[maxn],h[maxn],gap[maxn];  
 bool bfs(){
 	memset(h,0,sizeof h);
-	memset(gap,0,sizoef gap);  
+	memset(gap,0,sizeof gap);  
     h[t]=1;
     queue<int> q;q.push(t);  
     while(!q.empty()){  
@@ -49,3 +49,4 @@ int ISAP(){
     return max_flow;  
 }
 ```
+
