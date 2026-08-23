@@ -56,3 +56,39 @@ void tarjan(int x,int fu){
     }  
 }
 ```
+#### 树链剖分求LCA
+```cpp
+const int maxn=5e5+5;  
+  
+int head[maxn],tot=1;  
+struct ele_e{int v,to;}e[maxn<<1];  
+void add(int u,int v){e[++tot]={v,head[u]};head[u]=tot;}  
+  
+int sz[maxn],son[maxn],fu[maxn],tp[maxn];  
+int d[maxn];  
+void dfs0(int x){  
+    sz[x]=1;  
+    for(int i=head[x];i;i=e[i].to){  
+        int y=e[i].v;if(y==fu[x])continue;  
+        fu[y]=x,d[y]=d[x]+1;dfs0(y);sz[x]+=sz[y];  
+        if(sz[son[x]]<sz[y])son[x]=y;  
+    }  
+}  
+void dfs1(int x,int k){  
+    tp[x]=k;  
+    if(!son[x])return;  
+    dfs1(son[x],k);  
+    for(int i=head[x];i;i=e[i].to){  
+        int y=e[i].v;if(y==fu[x]||y==son[x])continue;  
+        dfs1(y,y);  
+    }  
+}  
+  
+int get_lca(int x,int y){  
+    while(tp[x]!=tp[y]){  
+        if(d[tp[x]]<d[tp[y]])swap(x,y);  
+        x=fu[tp[x]];  
+    }  
+    return d[x]<d[y]?x:y;  
+}
+```
