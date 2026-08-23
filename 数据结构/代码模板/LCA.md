@@ -31,3 +31,28 @@ int get_lca(int x,int y){
     return get_pre(st[i][x],st[i][y-(1<<i)+1]);  
 }
 ```
+#### Tarjan算法
+```cpp
+const int maxn=5e5+5;  
+  
+int head[maxn],tot=1;  
+struct ele_e{int v,to;}e[maxn<<1];  
+void add(int u,int v){e[++tot]={v,head[u]};head[u]=tot;}  
+  
+int fa[maxn];  
+int get(int x){return fa[x]==x?x:fa[x]=get(fa[x]);}  
+  
+int ans[maxn];vector<pii> qry[maxn];  //相当的情况需要提前处理
+bool vis[maxn];  
+void tarjan(int x,int fu){  
+    for(int i=head[x];i;i=e[i].to){  
+        int y=e[i].v;if(y==fu)continue;  
+        tarjan(y,x);  
+        vis[y]=1,fa[y]=x;  
+    }  
+    for(int i=0;i<qry[x].size();i++){  
+        int y=qry[x][i].fi;if(!vis[y])continue;  
+        ans[qry[x][i].se]=get(y);  
+    }  
+}
+```
