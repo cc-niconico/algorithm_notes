@@ -92,3 +92,45 @@ int get_lca(int x,int y){
     return d[x]<d[y]?x:y;  
 }
 ```
+#### 树上倍增
+```cpp
+const int maxn=5e5+5;  
+const int maxlg=25;  
+  
+int head[maxn],tot=1;  
+struct ele_e{int v,to;}e[maxn<<1];  
+void add(int u,int v){e[++tot]={v,head[u]};head[u]=tot;}  
+  
+int N,M,S;  
+int lg[maxn],f[maxn][maxlg];  //缓存优化，由于查询都是对同一个点，lg放到第二维度
+int d[maxn];  
+  
+int q[maxn],h,t;  
+void bfs(){  //数据量大时用dfs太慢
+    h=1,t=0;q[++t]=S;  
+    while(h<=t){  
+        int x=q[h++];  
+        for(int i=head[x];i;i=e[i].to){  
+            int y=e[i].v;if(y==f[x][0])continue;  
+            f[y][0]=x,d[y]=d[x]+1;q[++t]=y;  
+        }  
+    }  
+}  
+  
+void init(){  
+    lg[0]=-1;for(int i=1;i<=N;i++)lg[i]=lg[i>>1]+1;  
+    d[S]=1;bfs();  
+    for(int i=1;i<=lg[N];i++)  
+        for(int j=1;j<=N;j++)f[j][i]=f[f[j][i-1]][i-1];  
+}  
+  
+int get_lca(int x,int y){  
+    if(d[x]<d[y])swap(x,y);  
+    for(int i=lg[N];i>=0&&d[x]>d[y];i--)  
+        if(d[f[x][i]]>=d[y])x=f[x][i];  
+    if(x==y)return x;  
+    for(int i=lg[N];i>=0;i--)  
+        if(f[x][i]!=f[y][i])x=f[x][i],y=f[y][i];  
+    return f[x][0];  
+}
+```
