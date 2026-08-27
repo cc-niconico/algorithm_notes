@@ -2,7 +2,7 @@
 const int maxn=1e6+5;  
 struct ele_t{int lc,rc,key,pri,sz;}t[maxn];int tot,root;  
 void update(int p){t[p].sz=t[t[p].lc].sz+t[t[p].rc].sz+1;}  
-int get_new(int x){t[++tot]={0,0,x,rand(),1};return tot;}  
+int get_new(int x){t[++tot]={0,0,x,rng(),1};return tot;}  
 //按键值分裂
 void split(int p,int x,int &L,int &R){  
     if(!p){L=R=0;return;}  
