@@ -22,7 +22,7 @@ void split(int p,int x,int &L,int &R){
 int merge(int L,int R){  
     if(!L||!R)return L+R;  
     if(t[L].pri<t[R].pri){lc[R]=merge(L,lc[R]);calc_t(R);return R;}  
-    else {rc[L]=merge(rc[L],R);clac(L);return L;}  
+    else {rc[L]=merge(rc[L],R);calc_t(L);return L;}  
 }  
 void insert(int x){  
     int L,R;split(root,x,L,R);  
