@@ -25,3 +25,6 @@
 条件：本质上是线性dp，但结合了树结构
 解法：利用树的线性性质；维护的数据结构需要回溯
 例题：[最大子树和](https://www.luogu.com.cn/problem/P1122)（最大子段和的树上版）[括号树](https://www.luogu.com.cn/problem/P5658) 
+
+
+[P4395 [BalticOI 2003] Gem 气垫车 (Day 1) - 洛谷](https://www.luogu.com.cn/problem/P4395)限制在相邻点
