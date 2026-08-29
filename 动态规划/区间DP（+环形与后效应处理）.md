@@ -5,6 +5,7 @@
 	1）一维区间DP [涂色](https://www.luogu.com.cn/problem/P4170) 
 	2）二维区间DP [翻转逆序对](https://www.luogu.com.cn/problem/P16920) 
 	3）环形区间DP：断环复制二倍
+	4）一些非标准区间DP，转移方程与区间DP一致
 3.后效应处理：
 	1）断环强制选中，二次线性DP（后效应处理）
 	2）断环复制二倍转成线性DP
