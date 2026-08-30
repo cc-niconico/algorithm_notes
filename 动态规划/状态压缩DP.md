@@ -12,4 +12,4 @@
 	4）点集覆盖
 	例题：[愤怒的小鸟](https://www.luogu.com.cn/problem/P2831) 
 	5）排列优化到集合枚举
-	例题：[No Change G](https://www.luogu.com.cn/problem/P3092) 
+	例题：[No Change G](https://www.luogu.com.cn/problem/P3092) [邦邦的大合唱站队](https://www.luogu.com.cn/problem/P3694) 
