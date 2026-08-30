@@ -4,9 +4,9 @@
 	2）3/多进制状压dp
 3.经典问题：
 	1）棋盘填充方案数
-	例题：[炮兵阵地](https://www.luogu.com.cn/problem/P2704) [Corn Fields G](https://www.luogu.com.cn/problem/P1879) 
+	例题：[炮兵阵地](https://www.luogu.com.cn/problem/P2704) [Corn Fields G](https://www.luogu.com.cn/problem/P1879) [摆上马](https://www.luogu.com.cn/problem/P5005) 
 	2）轮廓线DP
-	例题：
+	例题：[一双木棋](https://www.luogu.com.cn/problem/P4363) 
 	3）图上连通性/路径（哈密顿路）
 	例题：[吃奶酪](https://www.luogu.com.cn/problem/P1433) 
 	4）点集覆盖
