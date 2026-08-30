@@ -1,4 +1,4 @@
-1.问题种类：用于需要记录集合状态作为信息才能DP转移的问题，如处理集合/排列问题
+1.问题种类：用于需要记录集合状态作为信息才能DP转移的问题，主要是集合枚举问题
 2.方法：
 	1）2进制状压dp
 	2）3/多进制状压dp
@@ -11,3 +11,5 @@
 	例题：[吃奶酪](https://www.luogu.com.cn/problem/P1433) 
 	4）点集覆盖
 	例题：[愤怒的小鸟](https://www.luogu.com.cn/problem/P2831) 
+	5）排列优化到集合枚举
+	例题：[No Change G](https://www.luogu.com.cn/problem/P3092) 
