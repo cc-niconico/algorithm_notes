@@ -15,7 +15,7 @@
 分类：
 	1）节点体积任意：时间复杂度$O(nV^2)$ ；
 	2）节点体积为1：时间复杂度$O(nV)$ (V<n)（上下限优化）
-例题：[潜入行动](https://www.luogu.com.cn/problem/P4516) [树上染色](https://www.luogu.com.cn/problem/P3177) 
+例题：[潜入行动](https://www.luogu.com.cn/problem/P4516) [树上染色](https://www.luogu.com.cn/problem/P3177) [city safety](https://codeforces.com/gym/103428/problem/H) 
 
 **2）二次扫描与换根法** 
 条件：
