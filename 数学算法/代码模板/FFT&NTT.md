@@ -36,6 +36,7 @@ void solve(int n){
 ```cpp
 const int maxn=5e6+5;  
 const int mod=998244353,g=3;  
+//mod必须为素数(求逆)且mod-1有足够大的2次幂(能整除)，998244353=119*2^23+1  
 int bound,N,rev[maxn];  
 int a[maxn];  
 int ksm(int x,int k){  
