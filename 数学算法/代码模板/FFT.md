@@ -25,8 +25,8 @@ void solve(int n){
 	fft(a);  
     //逆变换    
 	fft(a);  
-    reverse(a+1,a+bound);  
-    for(int i=0;i<bound;i++)  
-        cout<<(int)(a[i].real()/bound+0.5)<<' ';  
+    reverse(a+1,a+N);  
+    for(int i=0;i<N;i++)  
+        cout<<(int)(a[i].real()/N+0.5)<<' ';  
 }
 ```
