@@ -34,41 +34,44 @@ void solve(int n){
 
 #### NTT
 ```cpp
-const int maxn=5e6+5;
-const int mod=998244353,g=3;
-int bound,N,rev[maxn];
-int a[maxn];
-int ksm(int x,int k){
-	int res=1;
-	while(k){
-		if(k&1)res=(ll)res*x%mod;
-		x=(ll)x*x%mod,k>>=1;
-	}
-	return res;
-}
-void ntt(int x[maxn]){
-    for(int i=0;i<N;i++)if(i>rev[i])swap(x[i],x[rev[i]]);
-    for(int M=1;M<N;M<<=1){
-        int dw=ksm(g,(mod-1)/(M<<1));
-        for(int l=0;l<N;l+=M<<1){
-            ll w=1;
-            for(int i=l;i<l+M;i++,w=w*dw%mod){
-                auto u=(x[i]+w*x[i+M])%mod,v=(x[i]-w*x[i+M])%mod;
-                if(v<0)v+=mod;
-                x[i]=u,x[i+M]=v;
-            }
-        }
-    }
-}
-void solve(int n){
-    bound=0;while(n>>bound)bound++;
-    for(int i=1;i<1<<bound;i++)rev[i]=rev[i>>1]>>1|(i&1)<<(bound-1);
-    N=1<<bound;
-    ntt(a);
-    ntt(a);
-    reverse(a+1,a+N);
-    int ni=ksm(N,mod-2);
-    for(int i=0;i<N;i++)a[i]=(ll)a[i]*ni%mod;
-    for(int i=0;i<N;i++)cout<<a[i]<<' ';
+const int maxn=5e6+5;  
+const int mod=998244353,g=3;  
+int bound,N,rev[maxn];  
+int a[maxn];  
+int ksm(int x,int k){  
+    int res=1;  
+    while(k){  
+        if(k&1)res=(ll)res*x%mod;  
+        x=(ll)x*x%mod,k>>=1;  
+    }  
+    return res;  
+}  
+void ntt(int x[maxn]){  
+    for(int i=0;i<N;i++)if(i>rev[i])swap(x[i],x[rev[i]]);  
+    for(int M=1;M<N;M<<=1){  
+        int dw=ksm(g,(mod-1)/(M<<1));  
+        for(int l=0;l<N;l+=M<<1){  
+            ll w=1;  
+            for(int i=l;i<l+M;i++,w=w*dw%mod){  
+                int u=(x[i]+w*x[i+M])%mod,v=(x[i]-w*x[i+M])%mod;  
+                if(v<0)v+=mod;  
+                x[i]=u,x[i+M]=v;  
+            }  
+        }  
+    }  
+}  
+void solve(int n){  
+    //预处理  
+    bound=0;while(n>>bound)bound++;  
+    for(int i=1;i<1<<bound;i++)rev[i]=rev[i>>1]>>1|(i&1)<<(bound-1);  
+    N=1<<bound;  
+    //正变换  
+    ntt(a);  
+    //逆变换  
+    ntt(a);  
+    reverse(a+1,a+N);  
+    int inv=ksm(N,mod-2);  
+    for(int i=0;i<N;i++)a[i]=(ll)a[i]*inv%mod;  
+    for(int i=0;i<N;i++)cout<<a[i]<<' ';  
 }
 ```
