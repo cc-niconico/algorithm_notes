@@ -19,15 +19,15 @@ void fft(complex<double> x[maxn]){
 }  
 void solve(int n){  
     //预处理    
-	bound=0;while(n>>bound)bound++;  
-    for(int i=1;i<1<<bound;i++)rev[i]=rev[i>>1]>>1|(i&1)<<(bound-1);  
-    N=1<<bound;  
+	bound=0;while((n-1)>>bound)bound++;  
+	N=1<<bound;  
+    for(int i=1;i<N;i++)rev[i]=rev[i>>1]>>1|(i&1)<<(bound-1);  
     //傅里叶变换    
 	fft(a);  
     //逆变换    
 	fft(a);  
     reverse(a+1,a+N);  
-    for(int i=0;i<N;i++)  
+    for(int i=0;i<n;i++)  
         cout<<(int)(a[i].real()/N+0.5)<<' ';  
 }
 ```
@@ -62,9 +62,9 @@ void ntt(int x[maxn]){
 }  
 void solve(int n){  
     //预处理  
-    bound=0;while(n>>bound)bound++;  
-    for(int i=1;i<1<<bound;i++)rev[i]=rev[i>>1]>>1|(i&1)<<(bound-1);  
+    bound=0;while((n-1)>>bound)bound++;  
     N=1<<bound;  
+    for(int i=1;i<N;i++)rev[i]=rev[i>>1]>>1|(i&1)<<(bound-1);  
     //正变换  
     ntt(a);  
     //逆变换  
@@ -72,6 +72,6 @@ void solve(int n){
     reverse(a+1,a+N);  
     int inv=ksm(N,mod-2);  
     for(int i=0;i<N;i++)a[i]=(ll)a[i]*inv%mod;  
-    for(int i=0;i<N;i++)cout<<a[i]<<' ';  
+    for(int i=0;i<n;i++)cout<<a[i]<<' ';  
 }
 ```
