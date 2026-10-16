@@ -5,7 +5,7 @@ ll pollard_rho(ll n){
     ll c=rand()%(n-1)+1,x=rand()%n;  
     ll y=x,i=1,k=2;  
     while(1){  
-        i++;x=((__int128)x*x%+c)%n;  
+        i++;x=((__int128)x*x+c)%n;  
         ll d=gcd(abs(y-x),n);  
         if(d!=1&&d!=n)return d;  
         if(y==x)return n;  
