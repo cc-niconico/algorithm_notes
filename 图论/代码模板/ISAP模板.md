@@ -5,8 +5,8 @@ const int maxm=1e6+5;
 const int INF=1e9;  
   
 int head[maxn],tot=1;  
-struct ele_e{int v,to,w;}e[maxm<<1];  
-void add(int u,int v,int w){e[++tot]={v,head[u],w};head[u]=tot;}  
+struct ele_e{int v,to,f;}e[maxm<<1];  
+void add(int u,int v,int f){e[++tot]={v,head[u],f};head[u]=tot;}  
   
 int N,s,t;  
   
@@ -19,7 +19,7 @@ bool bfs(){
     while(!q.empty()){  
         int x=q.front();q.pop();  
         ++gap[h[x]];  
-        for(int i=head[x];i;i=e[i].to)if(e[i^1].w){  
+        for(int i=head[x];i;i=e[i].to)if(e[i^1].f){  
             int y=e[i].v;if(h[y])continue;  
             h[y]=h[x]+1;q.push(y);  
         }  
@@ -30,10 +30,10 @@ bool bfs(){
 int dfs(int x,int sum){  
     if(x==t)return sum;  
     int flow=0;  
-    for(int i=nw[x];i;nw[x]=i=e[i].to)if(e[i].w){  
+    for(int i=nw[x];i;nw[x]=i=e[i].to)if(e[i].f){  
         int y=e[i].v;if(h[x]!=h[y]+1)continue;  
-        int k=dfs(y,min(e[i].w,sum-flow));  
-        flow+=k,e[i].w-=k,e[i^1].w+=k;  
+        int k=dfs(y,min(e[i].f,sum-flow));  
+        flow+=k,e[i].f-=k,e[i^1].f+=k;  
         if(sum==flow||h[s]>N)return flow;  
     }  
     if(!--gap[h[x]])h[s]=N+1;  
