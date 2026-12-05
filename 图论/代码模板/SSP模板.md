@@ -40,6 +40,7 @@ void aug(){
 }
 
 void solve(){
+	max_flow=min_cost=0;
 	while(SPFA())aug();
 }
 ```
@@ -105,6 +106,7 @@ void aug(){
 }
 
 void solve(){
+	max_flow=min_cost=0;
     SPFA();
     while(dijkstra())aug();
 }
