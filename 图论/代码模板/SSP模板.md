@@ -1,3 +1,5 @@
+# SSP 模板
+
 ```cpp
 const int maxn=5e3+5;  
 const int maxm=5e4+5;  
@@ -44,7 +46,9 @@ void solve(){
 	while(SPFA())aug();
 }
 ```
-#### Primal-Dual
+
+## Primal-Dual
+
 ```cpp
 const int maxn=5e3+5;  
 const int maxm=5e4+5;  

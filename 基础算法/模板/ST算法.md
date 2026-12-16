@@ -1,3 +1,5 @@
+# ST 算法模板
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxlg=20;  

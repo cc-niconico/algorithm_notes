@@ -1,3 +1,5 @@
+# Prim 算法模板
+
 ```cpp
 const int maxn=5e3+5;  
 const int INF=0x3f3f3f3f;  
@@ -15,4 +17,5 @@ int prim(int n){
     return res;  
 }
 ```
-稀疏图也可用堆优化，但就不如直接Kruskal
+
+稀疏图也可用堆优化，但就不如直接 Kruskal

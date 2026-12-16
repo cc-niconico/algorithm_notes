@@ -1,3 +1,5 @@
+# FHQ Treap 模板
+
 ```cpp
 const int maxn=1e6+5;  
 mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());  

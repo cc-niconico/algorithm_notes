@@ -1,3 +1,5 @@
+# CDQ 分治模板
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxm=2e5+5;  

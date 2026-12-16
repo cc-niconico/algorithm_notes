@@ -1,3 +1,5 @@
+# pollard-rho 模板
+
 ```cpp
 vector<int> fac;  
 ll gcd(ll a,ll b){return !b?a:gcd(b,a%b);}  

@@ -1,3 +1,5 @@
+# Kruskal 算法模板
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxm=5e5+5;  

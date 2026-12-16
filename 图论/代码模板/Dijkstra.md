@@ -1,4 +1,7 @@
+# Dijkstra 模板
+
 邻接矩阵：
+
 ```cpp
 const int maxn=1000;  
   
@@ -19,6 +22,7 @@ void dijkstra(int s){
 ```
 
 邻接表：
+
 ```cpp
 const int maxn=1e5;  
 const int maxm=1e6;  

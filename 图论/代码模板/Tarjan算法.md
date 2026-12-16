@@ -1,4 +1,7 @@
-#### e-Dcc：
+# Tarjan 算法模板
+
+## e-Dcc
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxm=5e5+5;  
@@ -36,7 +39,8 @@ void solve(){
 }
 ```
 
-#### v-Dcc：
+## v-Dcc
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxm=5e5+5;  
@@ -76,7 +80,8 @@ void solve(){
 }
 ```
 
-#### 圆方树建图：
+## 圆方树建图
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxm=5e5+5;  
@@ -111,7 +116,8 @@ void solve(){
 }
 ```
 
-#### 有向图-强连通分量：
+## 有向图-强连通分量
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxm=5e5+5;  
@@ -143,4 +149,3 @@ void solve(){
 }
 //注意可能有重边
 ```
-
