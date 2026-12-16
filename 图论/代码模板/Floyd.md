@@ -1,3 +1,5 @@
+# Floyd 模板
+
 ```cpp
 const int maxn=100;  
 int dis[maxn][maxn],n,path[maxn][maxn];  
@@ -16,6 +18,7 @@ void floyd(){
 ```
 
 传递闭包简单优化：
+
 ```cpp
 const int maxn=100;
 bool f[maxn][maxn];int n;
@@ -27,7 +30,8 @@ void floyd(){
 }
 ```
 
-传递闭包bitset优化：
+传递闭包 bitset 优化：
+
 ```cpp
 const int maxn=1000;
 bitset<maxn> f[maxn];int n;

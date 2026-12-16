@@ -1,4 +1,7 @@
-#### DFN序+ST表求
+# LCA 模板
+
+## DFN 序+ST 表求
+
 ```cpp
 const int maxn=1e5+5;  
 const int maxlg=18;  
@@ -31,7 +34,9 @@ int get_lca(int x,int y){
     return get_pre(st[i][x],st[i][y-(1<<i)+1]);  
 }
 ```
-#### Tarjan算法
+
+## Tarjan 算法
+
 ```cpp
 const int maxn=5e5+5;  
   
@@ -56,7 +61,9 @@ void tarjan(int x,int fu){
     }  
 }
 ```
-#### 树链剖分求LCA
+
+## 树链剖分求 LCA
+
 ```cpp
 const int maxn=5e5+5;  
   
@@ -92,7 +99,9 @@ int get_lca(int x,int y){
     return d[x]<d[y]?x:y;  
 }
 ```
-#### 树上倍增
+
+## 树上倍增
+
 ```cpp
 const int maxn=5e5+5;  
 const int maxlg=25;  

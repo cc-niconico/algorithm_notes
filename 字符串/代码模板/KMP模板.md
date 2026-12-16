@@ -1,3 +1,5 @@
+# KMP 模板
+
 ```cpp
 int a[maxn],nxt[maxn];  
 void calc_nxt(int num){  

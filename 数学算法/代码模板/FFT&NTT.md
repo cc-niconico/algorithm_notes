@@ -1,4 +1,7 @@
-#### FFT
+# FFT&NTT 模板
+
+## FFT
+
 ```cpp
 const int maxn=5e6+5;  
 const double pi=acos(-1);  
@@ -32,7 +35,8 @@ void solve(int n){
 }
 ```
 
-#### NTT
+## NTT
+
 ```cpp
 const int maxn=5e6+5;  
 const int mod=998244353,g=3;  
